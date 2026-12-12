@@ -1,4 +1,4 @@
-package in.nijatva.recorder.ui
+package `in`.nijatva.recorder.ui
 
 import android.media.MediaPlayer
 import android.media.MediaRecorder
@@ -31,9 +31,9 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
-import in.nijatva.recorder.R
-import in.nijatva.recorder.data.Recording
-import in.nijatva.recorder.data.Recordings
+import `in`.nijatva.recorder.R
+import `in`.nijatva.recorder.data.Recording
+import `in`.nijatva.recorder.data.Recordings
 import java.io.File
 
 @Composable
